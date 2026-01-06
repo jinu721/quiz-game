@@ -1,0 +1,90 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple",
+      "question": "What is the capital of France?",
+      "options": ["London", "Berlin", "Paris", "Madrid"],
+      "answer": 3,
+      "category": "Geography",
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "type": "truefalse",
+      "question": "The Earth is flat.",
+      "answer": false,
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": 3,
+      "type": "multiple",
+      "question": "Which programming language is known for its simplicity and readability?",
+      "options": ["C++", "Python", "Assembly", "Perl"],
+      "answer": 2,
+      "category": "Programming",
+      "difficulty": "easy"
+    },
+    {
+      "id": 4,
+      "type": "multiple",
+      "question": "What is the largest planet in our solar system?",
+      "options": ["Earth", "Mars", "Jupiter", "Saturn"],
+      "answer": 3,
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": 5,
+      "type": "truefalse",
+      "question": "Go was created by Google.",
+      "answer": true,
+      "category": "Programming",
+      "difficulty": "medium"
+    },
+    {
+      "id": 6,
+      "type": "multiple",
+      "question": "Which year was the first iPhone released?",
+      "options": ["2005", "2006", "2007", "2008"],
+      "answer": 3,
+      "category": "Technology",
+      "difficulty": "medium"
+    },
+    {
+      "id": 7,
+      "type": "multiple",
+      "question": "What is the time complexity of binary search?",
+      "options": ["O(n)", "O(log n)", "O(n²)", "O(1)"],
+      "answer": 2,
+      "category": "Programming",
+      "difficulty": "hard"
+    },
+    {
+      "id": 8,
+      "type": "truefalse",
+      "question": "Mount Everest is the tallest mountain on Earth.",
+      "answer": true,
+      "category": "Geography",
+      "difficulty": "easy"
+    },
+    {
+      "id": 9,
+      "type": "multiple",
+      "question": "What does CPU stand for?",
+      "options": ["Central Processing Unit", "Computer Personal Unit", "Central Program Unit", "Computer Processing Unit"],
+      "answer": 1,
+      "category": "Technology",
+      "difficulty": "easy"
+    },
+    {
+      "id": 10,
+      "type": "truefalse",
+      "question": "JavaScript and Java are the same programming language.",
+      "answer": false,
+      "category": "Programming",
+      "difficulty": "easy"
+    }
+  ]
+}
